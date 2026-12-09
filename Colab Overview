@@ -1,0 +1,98 @@
+Population Analysis and Visualization (1960–2024)
+Prodigy InfoTech Data Science Internship — Task 1 (PRODIGY_DS_01)
+
+Project Overview
+This project explores global population data using the World Bank's World Development Indicators dataset.
+The primary objective is to visualize population distribution using bar charts and histograms, as required by Prodigy InfoTech Data Science Internship Task 1.
+The project extends beyond the original task by investigating population trends, country-level comparisons, population growth, and demographic differences over time.
+
+Project Objectives
+- Explore and understand a real-world population dataset.
+- Clean and prepare population data for analysis.
+- Identify the ten most populated countries in 2024.
+- Visualize population distribution across countries.
+- Examine global population trends between 1960 and 2024.
+- Identify countries with the largest absolute population increases.
+- Investigate countries experiencing population decline.
+- Compare population growth rates across countries.
+- Communicate findings through clear and informative visualizations.
+
+Dataset
+Source: World Bank — World Development Indicators
+Attribute                                           Description 
+Indicator                                           Population, total 
+Indicator code                                      SP.POP.TOTL 
+Time period                                         1960–2024 
+Main analysis year                                  2024 
+Data type                                           Country and regional population records
+
+The dataset contains population figures for individual countries, territories, and regional or income-group aggregates.
+Regional aggregates are excluded from country-level comparisons to avoid mixing country populations with regional totals.
+
+Tools and Technologies
+- Python
+- Google Colab
+- Pandas — data manipulation and analysis
+- NumPy — numerical calculations
+- Matplotlib — data visualization
+- Seaborn — statistical visualization
+- Pycountry — ISO country-code reference
+- GitHub — project documentation and version control
+
+Methodology
+The project follows these main stages:
+1. Data loading: Imported the World Bank CSV dataset into Python.
+2. Data inspection: Examined dataset dimensions, column names, data types, and missing values.
+3. Data cleaning: Removed completely empty columns, checked duplicates, converted year columns to numeric values, and investigated missing data.
+4. Data classification: Separated recognised country and territory records from aggregate records for country-level analysis.
+5. Exploratory data analysis: Investigated population patterns, rankings, and changes over time.
+6. Visualization: Created charts to communicate the findings.
+7. Documentation: Recorded the analysis, methodology, visualizations, and conclusions.
+
+Key Visualizations
+The project investigates the following questions:
+Visualization                                                 Analytical question 
+Top 10 population bar chart                                   Which countries have the largest populations in 2024? 
+Population histogram                                          How is population distributed across countries? 
+Global population trend                                       How has world population changed since 1960? 
+Population increase chart                                     Which countries gained the most people between 2000 and 2024? 
+Population decline chart                                      Which countries experienced population decline? 
+Percentage growth chart                                       Which countries experienced the fastest proportional growth? 
+
+Visualizations
+1. Top 10 Most Populated Countries in 2024
+(Visualizations/top_10_population_2024.png)
+
+2. Population Distribution in 2024
+(Visualizations/population_distribution_2024.png)
+
+3. Global Population Growth (1960–2024)**
+(Visualizations/global_population_trend.png)
+
+4. Largest Population Increases (2000–2024)
+(Visualizations/largest_population_increases.png)
+
+Key Findings
+The analysis investigates the uneven distribution of population across countries and territories, changes in global population over time, and differences in population growth.
+Detailed numerical results and interpretations are documented in the project notebook and findings document.
+
+
+Data Considerations and Limitations
+- Missing population values are not automatically treated as zero.
+- Regional and income-group aggregates are not included in country-level rankings.
+- Country and territory classification depends on the country-code reference used; exceptional or unmatched records require review.
+- Population changes between two years represent absolute differences unless explicitly expressed as percentages.
+- Results depend on the World Bank dataset's coverage and definitions.
+
+Data Source
+World Bank — World Development Indicators.
+Indicator: Population, total (SP.POP.TOTL).
+Dataset portal: https://data.worldbank.org/indicator/SP.POP.TOTL
+
+Author
+Developed as part of the Prodigy InfoTech Data Science Internship.
+
+Acknowledgements
+- Prodigy InfoTech for the learning opportunity.
+- World Bank for providing the population dataset.
+- The Python open-source community for the analytical libraries used in this project.
